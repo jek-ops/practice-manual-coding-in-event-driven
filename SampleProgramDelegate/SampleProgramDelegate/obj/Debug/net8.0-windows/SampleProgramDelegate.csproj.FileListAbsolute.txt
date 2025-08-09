@@ -1,0 +1,17 @@
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\bin\Debug\net8.0-windows\SampleProgramDelegate.exe
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\bin\Debug\net8.0-windows\SampleProgramDelegate.deps.json
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\bin\Debug\net8.0-windows\SampleProgramDelegate.runtimeconfig.json
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\bin\Debug\net8.0-windows\SampleProgramDelegate.dll
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\bin\Debug\net8.0-windows\SampleProgramDelegate.pdb
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\SampleProgramDelegate.Form1.resources
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\SampleProgramDelegate.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\SampleProgramDelegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\SampleProgramDelegate.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\SampleProgramDelegate.AssemblyInfo.cs
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\SampleProgramDelegate.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\SampleProgramDelegate.dll
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\refint\SampleProgramDelegate.dll
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\SampleProgramDelegate.pdb
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\SampleProgramDelegate.genruntimeconfig.cache
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\ref\SampleProgramDelegate.dll
+C:\Users\USER\source\repos\Sabornay\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\net8.0-windows\SampleProgramDelegate.Properties.Resources.resources
